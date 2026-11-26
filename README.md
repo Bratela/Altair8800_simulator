@@ -33,8 +33,25 @@ cargo build --release
 ```sh
 altair8800 --demo
 ```
+или
+
+```sh
+./target/release/altair8800 --demo или -d
+```
 
 Демо печатает приветствие и затем возвращает всё, что вы набираете (эхо). Чтобы выйти, нажмите **Ctrl-]**, затем введите `q`.
+
+```sh
+
+./target/release/altair8800 --demo
+Altair 8800 (Intel 8080 @ 2 МГц). Монитор: Ctrl-].
+Hello from Altair 8800!
+Type something (Ctrl-] = monitor):
+
+A=00 B=00 C=0A D=00 E=00 H=00 L=5D  SP=0100 PC=0073  [-Z-P-] INTE=0
+0073: IN    10H
+
+```
 
 ## Параметры командной строки
 
