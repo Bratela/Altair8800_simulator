@@ -1,0 +1,12 @@
+[package]
+name = "altair8800"
+version = "0.1.0"
+edition = "2021"
+description = "Эмулятор MITS Altair 8800 (Intel 8080) для командной строки Linux"
+
+[dependencies]
+libc = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = true
